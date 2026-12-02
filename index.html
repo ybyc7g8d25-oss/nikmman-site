@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>НИКМАНН — фриланс-биржа: находи проекты или людей под задачу</title>
+  <meta name="description" content="Реальные заказы, проверенные исполнители и безопасные сделки — всё в одном месте. Найдите фрилансера или начните зарабатывать на НИКМАНН.">
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Onest:wght@400;500;600;700;800&family=Raleway:wght@800;900&display=swap">
+  <link rel="stylesheet" href="css/style.css?v=20261201221437">
+  <link rel="stylesheet" href="css/pages.css?v=20261201221437">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <!-- Первый экран -->
+    <section class="hero">
+      <img class="hero-bg" src="assets/img/hero.jpg" alt="" fetchpriority="high">
+      <div class="wrap">
+        <div class="hero-content">
+          <p class="hero-brand brand-word">НИКМАНН</p>
+          <h1 class="hero-title">Находи проекты или людей под задачу.</h1>
+          <p class="hero-sub">Реальные заказы, отклики и защищённые сделки — всё в одном месте.</p>
+          <form class="hero-search" action="search.html" role="search">
+            <span class="hero-search-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+            <input type="search" name="q" placeholder="Какая услуга вам нужна? Например: логотип, лендинг, монтаж…" aria-label="Поиск по задачам и специалистам">
+            <button type="submit" aria-label="Найти"><span>Найти</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+          </form>
+          <div class="hero-tags" id="hero-tags">
+            <span class="hero-tags-lbl">Популярное:</span>
+            <a class="hero-tag" href="search.html?q=веб-дизайн">Веб-дизайн</a>
+            <a class="hero-tag" href="search.html?q=логотип">Логотипы</a>
+            <a class="hero-tag" href="search.html?q=верстка">Сайты</a>
+            <a class="hero-tag" href="search.html?q=монтаж">Видеомонтаж</a>
+            <a class="hero-tag" href="search.html?q=бот">ИИ-боты</a>
+            <a class="hero-tag extra" href="search.html?cat=business">Маркетинг</a>
+            <a class="hero-tag extra" href="search.html?q=перевод">Перевод EN/RU</a>
+            <a class="hero-tag extra" href="search.html?q=интерьер">Интерьер</a>
+            <a class="hero-tag extra" href="search.html?q=обложка">Обложки YouTube</a>
+            <button class="hero-tag more" type="button" aria-label="Показать ещё теги" aria-expanded="false" id="tags-more"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <button class="hero-play" type="button" id="hero-play" aria-label="Смотреть видео о платформе">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z" fill="currentColor"/></svg>
+      </button>
+    </section>
+
+    <!-- Популярные сферы -->
+    <section class="section wrap reveal">
+      <div class="row-between section-head">
+        <div>
+          <h2 class="h2">Популярные сферы</h2>
+          <p class="lead">Категории, пользующиеся наибольшим спросом</p>
+        </div>
+        <a class="show-all" href="search.html">Все категории<svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="spheres" id="spheres"></div>
+    </section>
+
+    <!-- Популярные услуги -->
+    <section class="section wrap reveal">
+      <div class="row-between section-head">
+        <div>
+          <h2 class="h2">Популярные услуги</h2>
+          <p class="lead">Проверенные специалисты с фиксированными пакетами и сроками</p>
+        </div>
+        <a class="show-all" href="search.html?sort=popular">Весь каталог<svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="home-gig-tabs" id="home-gig-tabs" role="tablist" aria-label="Фильтр услуг по категории"></div>
+      <div class="svc-grid mt-24" id="home-gigs"></div>
+    </section>
+
+    <!-- Безопасная покупка услуг -->
+    <section class="section wrap reveal">
+      <div class="section-head">
+        <h2 class="h2">Покупайте услуги надёжно</h2>
+        <p class="lead">Найдите нужного фрилансера с полной защитой сделки</p>
+      </div>
+      <div class="safe-grid" id="safe-grid"></div>
+      <div class="join-row">
+        <a class="btn btn-dark btn-lg" href="register.html" id="join-btn" data-auth="register">Присоединиться</a>
+        <a class="btn btn-outline btn-lg" href="how-it-works.html">Как это работает</a>
+      </div>
+    </section>
+
+    <!-- НИКМАНН для фрилансеров -->
+    <section class="section wrap reveal" id="for-freelancers">
+      <div class="fl-panel">
+        <div class="fl-panel-head">
+          <div>
+            <p class="fl-panel-kicker"><span class="brand-word">НИКМАНН</span> · Для фрилансеров</p>
+            <h2 class="fl-panel-title">Зарабатывайте на своих навыках без лишних посредников</h2>
+            <p class="fl-panel-sub">Публикуйте пакеты услуг, общайтесь с клиентами напрямую и получайте гарантированную оплату за каждый заказ.</p>
+          </div>
+          <a class="btn btn-white btn-lg" href="become-freelancer.html">Начать работу<svg class="ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="marquee"><div class="marquee-track" id="fl-row-1"></div></div>
+      </div>
+    </section>
+
+    <!-- Советы по использованию -->
+    <section class="section wrap reveal">
+      <div class="section-head">
+        <h2 class="h2">Советы и помощь</h2>
+        <p class="lead">Полезные руководства и ответы по работе с платформой</p>
+      </div>
+      <div class="tips-grid">
+        <div class="tips-col">
+          <div class="tip-card tip-q">
+            <img src="assets/img/tips-question.jpg" alt="">
+            <div class="tip-txt">
+              <h3>Остались вопросы?</h3>
+              <form action="help.html" role="search">
+                <input type="search" name="q" placeholder="Спросите что угодно…" aria-label="Задайте вопрос">
+                <button type="submit" aria-label="Найти ответ"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              </form>
+            </div>
+          </div>
+          <a class="tip-card tip-eff" href="tips.html">
+            <img src="assets/img/tips-efficiency.jpg" alt="">
+            <div class="tip-txt">
+              <h3>Повысьте эффективность</h3>
+              <p>Полезные советы для заказчиков и фрилансеров</p>
+            </div>
+          </a>
+        </div>
+        <a class="tip-card tip-steps" href="how-it-works.html">
+          <img src="assets/img/tips-steps.jpg" alt="">
+          <div class="tip-txt">
+            <p>Простые шаги, чтобы начать работу<br>на платформе</p>
+            <span class="brand-word">НИКМАНН</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js?v=20261201221437"></script>
+  <script src="js/app.js?v=20261201221437"></script>
+  <script src="js/pages/home.js?v=20261201221437"></script>
+</body>
+</html>

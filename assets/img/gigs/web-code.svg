@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" fill="#16181d"/>
+  <rect x="36" y="42" width="310" height="316" rx="14" fill="#1f2229" stroke="#2f3440"/>
+  <circle cx="58" cy="64" r="4.5" fill="#525866"/>
+  <circle cx="74" cy="64" r="4.5" fill="#525866"/>
+  <circle cx="90" cy="64" r="4.5" fill="#525866"/>
+  <text x="112" y="68" fill="#8b94a6" font-family="monospace" font-size="11">App.tsx</text>
+  <rect x="56" y="96" width="56" height="8" rx="4" fill="#c084fc"/>
+  <rect x="120" y="96" width="90" height="8" rx="4" fill="#7aa2f7"/>
+  <rect x="72" y="118" width="44" height="8" rx="4" fill="#9ece6a"/>
+  <rect x="124" y="118" width="128" height="8" rx="4" fill="#e0af68"/>
+  <rect x="72" y="140" width="84" height="8" rx="4" fill="#a9b1d6"/>
+  <rect x="164" y="140" width="70" height="8" rx="4" fill="#7dcfff"/>
+  <rect x="88" y="162" width="144" height="8" rx="4" fill="#7aa2f7" fill-opacity="0.7"/>
+  <rect x="88" y="184" width="110" height="8" rx="4" fill="#e0af68"/>
+  <rect x="206" y="184" width="66" height="8" rx="4" fill="#f7768e"/>
+  <rect x="88" y="206" width="160" height="8" rx="4" fill="#a9b1d6" fill-opacity="0.5"/>
+  <rect x="72" y="228" width="96" height="8" rx="4" fill="#c084fc"/>
+  <rect x="56" y="250" width="60" height="8" rx="4" fill="#a9b1d6" fill-opacity="0.35"/>
+  <rect x="56" y="286" width="270" height="52" rx="10" fill="#262a33" stroke="#3b414f"/>
+  <circle cx="88" cy="312" r="15" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <text x="88" y="316" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="800">99</text>
+  <text x="116" y="308" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">PageSpeed &amp; Clean Code</text>
+  <text x="116" y="324" fill="#9ca3b4" font-family="Inter, system-ui, sans-serif" font-size="11">HTML5 · CSS3 · React · Adaptive</text>
+  <rect x="372" y="42" width="232" height="316" rx="14" fill="#ffffff"/>
+  <rect x="392" y="64" width="192" height="106" rx="10" fill="#18191b"/>
+  <text x="412" y="106" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="800">Studio Grid.</text>
+  <rect x="412" y="122" width="82" height="24" rx="6" fill="#ffffff"/>
+  <rect x="392" y="188" width="90" height="72" rx="8" fill="#f3f4f6"/>
+  <rect x="494" y="188" width="90" height="72" rx="8" fill="#f3f4f6"/>
+  <rect x="392" y="274" width="192" height="62" rx="8" fill="#f3f4f6"/>
+</svg>

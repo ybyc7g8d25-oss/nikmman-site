@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" fill="#eff1f5"/>
+  <rect x="44" y="64" width="252" height="272" rx="16" fill="#ffffff" stroke="#dde1e8"/>
+  <rect x="68" y="88" width="52" height="26" rx="7" fill="#18191b"/>
+  <text x="94" y="106" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="800">RU</text>
+  <text x="68" y="152" fill="#18191b" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="700">Локализация</text>
+  <text x="68" y="178" fill="#18191b" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="700">и перевод</text>
+  <rect x="68" y="206" width="190" height="9" rx="4.5" fill="#d5dae2"/>
+  <rect x="68" y="226" width="164" height="9" rx="4.5" fill="#d5dae2"/>
+  <rect x="68" y="246" width="140" height="9" rx="4.5" fill="#e5e9ef"/>
+  <rect x="344" y="64" width="252" height="272" rx="16" fill="#18191b"/>
+  <rect x="368" y="88" width="52" height="26" rx="7" fill="#ffffff"/>
+  <text x="394" y="106" text-anchor="middle" fill="#18191b" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="800">EN</text>
+  <text x="368" y="152" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="700">Native-level</text>
+  <text x="368" y="178" fill="#c7cad1" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="700">Translation</text>
+  <rect x="368" y="206" width="190" height="9" rx="4.5" fill="#3a3d45"/>
+  <rect x="368" y="226" width="164" height="9" rx="4.5" fill="#3a3d45"/>
+  <rect x="368" y="246" width="140" height="9" rx="4.5" fill="#2b2d33"/>
+  <circle cx="320" cy="200" r="28" fill="#18191b" stroke="#eff1f5" stroke-width="5"/>
+  <path d="M308 195h24m-6-6l6 6-6 6M332 205h-24m6-6l-6 6 6 6" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" fill="#eff1f5"/>
+  <rect x="40" y="34" width="560" height="332" rx="16" fill="#ffffff" stroke="#dde1e8"/>
+  <rect x="40" y="34" width="82" height="332" rx="16" fill="#18191b"/>
+  <rect x="106" y="34" width="16" height="332" fill="#18191b"/>
+  <rect x="64" y="64" width="34" height="34" rx="9" fill="#ffffff"/>
+  <rect x="68" y="122" width="26" height="8" rx="4" fill="#464952"/>
+  <rect x="68" y="146" width="26" height="8" rx="4" fill="#464952"/>
+  <rect x="68" y="170" width="26" height="8" rx="4" fill="#464952"/>
+  <rect x="144" y="56" width="210" height="134" rx="12" fill="#f7f8fa" stroke="#e6e8ec"/>
+  <text x="164" y="82" fill="#6f7278" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700">ДИНАМИКА ПРОДАЖ</text>
+  <path d="M164 162 L202 136 L242 146 L284 106 L332 94" fill="none" stroke="#18191b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="332" cy="94" r="5.5" fill="#18191b"/>
+  <rect x="372" y="56" width="206" height="134" rx="12" fill="#f7f8fa" stroke="#e6e8ec"/>
+  <circle cx="436" cy="126" r="36" fill="none" stroke="#e2e5ea" stroke-width="14"/>
+  <circle cx="436" cy="126" r="36" fill="none" stroke="#3b5b8a" stroke-width="14" stroke-dasharray="150 226" transform="rotate(-90 436 126)"/>
+  <text x="492" y="122" fill="#18191b" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="800">68%</text>
+  <text x="492" y="142" fill="#6f7278" font-family="Inter, system-ui, sans-serif" font-size="11">Рост ROI</text>
+  <rect x="144" y="210" width="434" height="134" rx="12" fill="#f7f8fa" stroke="#e6e8ec"/>
+  <rect x="166" y="232" width="390" height="18" rx="5" fill="#e6e9ef"/>
+  <rect x="166" y="264" width="390" height="14" rx="5" fill="#ffffff"/>
+  <rect x="166" y="288" width="390" height="14" rx="5" fill="#ffffff"/>
+  <rect x="166" y="312" width="310" height="14" rx="5" fill="#eceef2"/>
+</svg>

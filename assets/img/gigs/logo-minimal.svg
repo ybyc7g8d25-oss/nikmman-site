@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" fill="#141517"/>
+  <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="1">
+    <path d="M80 0v400M160 0v400M240 0v400M320 0v400M400 0v400M480 0v400M560 0v400"/>
+    <path d="M0 80h640M0 160h640M0 240h640M0 320h640"/>
+  </g>
+  <circle cx="236" cy="200" r="96" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-dasharray="4 4"/>
+  <circle cx="236" cy="200" r="64" fill="none" stroke="#ffffff" stroke-opacity="0.18"/>
+  <rect x="180" y="144" width="112" height="112" rx="26" fill="#f4f2ee"/>
+  <path d="M212 226v-52l48 52v-52" fill="none" stroke="#141517" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="326" y="190" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="38" font-weight="800" letter-spacing="5">NOVA</text>
+  <text x="328" y="218" fill="#9a9da5" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="500" letter-spacing="3.5">BRAND IDENTITY</text>
+  <rect x="328" y="236" width="44" height="12" rx="6" fill="#f4f2ee"/>
+  <rect x="380" y="236" width="44" height="12" rx="6" fill="#c7a27c"/>
+  <rect x="432" y="236" width="44" height="12" rx="6" fill="#32343a"/>
+</svg>

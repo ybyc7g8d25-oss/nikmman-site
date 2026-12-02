@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" fill="#13141a"/>
+  <ellipse cx="320" cy="185" rx="175" ry="66" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5" transform="rotate(-14 320 185)"/>
+  <ellipse cx="320" cy="185" rx="175" ry="66" fill="none" stroke="#9ca3ff" stroke-opacity="0.3" stroke-width="1.5" transform="rotate(18 320 185)"/>
+  <polygon points="320,96 392,138 320,180 248,138" fill="#f0f1f5"/>
+  <polygon points="248,138 320,180 320,264 248,222" fill="#8c92a4"/>
+  <polygon points="392,138 320,180 320,264 392,222" fill="#3a3f4d"/>
+  <rect x="84" y="308" width="472" height="54" rx="12" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+  <line x1="120" y1="335" x2="520" y2="335" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="170" y="328" width="14" height="14" fill="#ffffff" transform="rotate(45 177 335)"/>
+  <rect x="313" y="328" width="14" height="14" fill="#d4a373" transform="rotate(45 320 335)"/>
+  <rect x="455" y="328" width="14" height="14" fill="#8c92a4" transform="rotate(45 462 335)"/>
+</svg>

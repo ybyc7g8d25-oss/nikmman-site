@@ -310,8 +310,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 .header-spacer { flex: 1; min-width: 8px; }
 .header-actions { display: flex; align-items: center; gap: 6px; }
 .header-nav { display: flex; align-items: center; gap: 4px; flex: none; }
-.nav-pill { display: inline-flex; align-items: center; gap: 6px; height: 38px; padding: 0 14px; border-radius: var(--r-sm); background: var(--c-bg-soft); border: 1px solid var(--c-line); font-family: var(--f-body); font-weight: 600; font-size: 14px; color: var(--c-ink); transition: background .18s; }
-.nav-pill:hover, .dd.is-open > .nav-pill { background: #eceef0; }
+.nav-pill { display: inline-flex; align-items: center; gap: 6px; height: 38px; padding: 0 14px; border-radius: var(--r-sm); background: transparent; border: 0; font-family: var(--f-body); font-weight: 600; font-size: 14px; color: var(--c-ink); transition: background .18s; }
+.nav-pill:hover, .dd.is-open > .nav-pill { background: var(--c-bg-soft); }
 .nav-pill svg { width: 14px; height: 14px; transition: transform .2s; }
 .dd.is-open > .nav-pill svg { transform: rotate(180deg); }
 .nav-sep { width: 1px; height: 14px; background: var(--c-line-strong); margin-inline: 2px; }

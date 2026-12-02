@@ -19,7 +19,7 @@
       ["Укажите языки", (u.langs || []).length > 0, "langs"], ["Пройдите верификацию", !!(u.verification && u.verification.doc), "verify"],
     ];
   }
-  const sectionEmpty = (title, text, btn, act) => '<section class="panel"><h2 class="panel-title">' + title + '</h2><p class="panel-sub">' + text + '</p><button class="btn btn-light mt-24" data-act="' + act + '">' + I("plus", "ic-sm") + btn + "</button></section>";
+  const sectionEmpty = (title, text, btn, act) => '<section class="panel"><h2 class="panel-title">' + title + '</h2><p class="panel-sub">' + text + '</p><button class="btn btn-dark mt-24" data-act="' + act + '">' + I("plus", "ic-sm") + btn + "</button></section>";
 
   function render() {
     const t = tasks(); const done = t.filter((x) => x[1]).length;
@@ -41,7 +41,7 @@
           : sectionEmpty("Образование", "Добавьте информацию об образовании или курсах.", "Добавить", "edu")) +
 
         '<section class="panel"><h2 class="panel-title">Ваши навыки</h2><div class="skill-grid mt-24">' + u.skills.map((s, i) => '<div class="skill-card"><div><b>' + esc(s.name) + "</b><span>" + esc(s.level) + '</span></div><div class="dd"><button class="icon-btn" data-dd aria-label="Действия">' + I("more") + '</button><div class="dd-panel right"><button class="dd-item" data-act="skill" data-i="' + i + '">' + I("edit") + 'Изменить</button><button class="dd-item" data-del="skills" data-i="' + i + '">' + I("trash") + "Удалить</button></div></div></div>").join("") + "</div>" +
-          '<button class="btn btn-light mt-24" data-act="skill">' + I("plus", "ic-sm") + "Добавить навыки</button></section>" +
+          '<button class="btn btn-dark mt-24" data-act="skill">' + I("plus", "ic-sm") + "Добавить навыки</button></section>" +
       "</div>" +
       '<aside class="prof-aside"><div class="panel"><div class="row-between"><b class="h4">Сила профиля</b><span class="strength"><b>' + done + "</b> / 10</span></div><p class=\"small muted mt-8\">Сильный профиль вызывает больше доверия у клиентов.</p><div class=\"progress mt-24\"><span style=\"width:" + done * 10 + '%"></span></div>' +
         '<div class="todo-btns mt-24">' + t.filter((x) => !x[1]).slice(0, 2).map((x) => '<button class="btn btn-light btn-block" data-act="' + x[2] + '">' + x[0] + "</button>").join("") + "</div>" +

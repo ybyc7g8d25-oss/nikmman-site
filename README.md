@@ -84,7 +84,7 @@ nikmann-site/
 
 ## Что подключить на бэкенде
 
-1. **Авторизация.** Регистрация, вход, сброс пароля, OAuth (Facebook) — окно входа в `js/app.js` (`NK.bindAuth`).
+1. **Авторизация.** Регистрация, вход, сброс пароля, вход через ВКонтакте (VK ID) и Telegram (Telegram Login) — окно входа в `js/app.js` (`NK.bindAuth`).
 2. **Каталог и поиск.** `GET /services` с фильтрами (параметры уже в URL: `q, cat, sub, sort, budget, days, rating, level, page`) — `search.js`.
 3. **Заказы.** Создание, статусы `active → delivered → done | cancel`, правки, спор, отзыв — `checkout.js`, `order.js`.
 4. **Оплата.** Платёжный провайдер (ЮKassa, CloudPayments, Stripe). ⚠️ Сейчас форма карты — макет. В боевой версии

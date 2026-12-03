@@ -905,3 +905,6 @@ a.tip-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-card); 
   .auth-title { font-size: 24px; }
   .auth-main { padding: 26px 20px 22px; }
 }
+
+/* Соцвход: осталась одна кнопка (Facebook) — на всю ширину */
+.auth-soc { grid-template-columns: 1fr; }

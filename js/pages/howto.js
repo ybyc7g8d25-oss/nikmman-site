@@ -17,7 +17,7 @@
   ];
   const steps = (arr) => '<ol class="how-steps">' + arr.map((s, i) => '<li class="reveal"><span class="how-num">0' + (i + 1) + '</span><span class="how-ic">' + I(s[0]) + "</span><h3 class=\"h4\">" + s[1] + '</h3><p class="small muted">' + s[2] + "</p></li>").join("") + "</ol>";
   $("#main").innerHTML =
-    '<section class="how-hero"><img src="assets/img/tips-steps.jpg" alt=""><div class="wrap"><p class="tiny" style="letter-spacing:.08em">ПРОСТЫЕ ШАГИ</p><h1 class="h1 mt-16">Как работает <span class="brand-word">НИКМАНН</span></h1><p class="lead mt-16">Безопасные сделки между клиентами и фрилансерами — от поиска до оплаты.</p>' +
+    '<section class="how-hero"><img src="assets/img/tips-steps.jpg" alt=""><div class="wrap"><p class="tiny" style="letter-spacing:.08em">ПРОСТЫЕ ШАГИ</p><h1 class="h1 mt-16">Как работает <span class="brand-word">НИКММАН</span></h1><p class="lead mt-16">Безопасные сделки между клиентами и фрилансерами — от поиска до оплаты.</p>' +
     '<div class="tabs mt-32" data-tabs role="tablist"><button class="tab is-active" data-tab="clients">Для клиентов</button><button class="tab" data-tab="freelancers">Для фрилансеров</button></div></div></section>' +
     '<div class="wrap"><div data-panel="clients">' + steps(clients) + '<div class="center mt-48"><a class="btn btn-dark btn-lg" href="search.html">Найти исполнителя</a></div></div>' +
     '<div data-panel="freelancers" id="freelancers" hidden>' + steps(fls) + '<div class="center mt-48"><a class="btn btn-dark btn-lg" href="become-freelancer.html">Стать фрилансером</a></div></div>' +

@@ -9,7 +9,7 @@
   const f = NK.fl(id);
   if (!f) { location.replace("404.html"); return; }
   NK.layout({ header: "auto" });
-  document.title = f.name + " — фрилансер НИКМАНН";
+  document.title = f.name + " — фрилансер НИКММАН";
   const S = NK.state();
   const svcs = NK.services().filter((s) => s.fl === id);
   const allReviews = NK.data.reviews.concat(NK.data.reviews.map((r) => Object.assign({}, r, { when: "3 месяца назад" })));

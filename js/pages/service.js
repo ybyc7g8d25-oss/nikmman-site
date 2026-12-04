@@ -8,7 +8,7 @@
   const cat = NK.cat(s.cat) || {};
   const f = NK.fl(s.fl) || { name: "—" };
   NK.layout({ header: "auto", activeCat: s.cat });
-  document.title = s.title + " — НИКМАНН";
+  document.title = s.title + " — НИКММАН";
   const D = NK.data;
   const isMine = s.fl === "me";
   const reviews = s.reviews ? D.reviews : [];

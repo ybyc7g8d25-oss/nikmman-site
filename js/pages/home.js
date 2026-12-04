@@ -66,7 +66,7 @@
 
   // Видео о платформе
   $("#hero-play").addEventListener("click", () => NK.modal({
-    title: "Как работает НИКМАНН", size: "lg",
+    title: "Как работает НИКММАН", size: "lg",
     body: '<div style="aspect-ratio:16/9;border-radius:14px;overflow:hidden;position:relative;background:#141517"><img src="assets/img/hero.jpg" alt="" style="width:100%;height:100%;object-fit:cover;opacity:.45"><div style="position:absolute;inset:0;display:grid;place-items:center;color:#fff;text-align:center;padding:24px"><div><b style="font-size:20px">Видео-презентация платформы</b><p class="small" style="margin-top:8px;opacity:.85">Положите видеофайл в assets/video/hero.mp4 — см. README</p></div></div></div>',
   }));
 })();

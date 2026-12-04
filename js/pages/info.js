@@ -7,7 +7,7 @@
   const p = NK.data.info[key];
   if (!p) { location.replace("404.html"); return; }
   NK.layout({ header: "auto" });
-  document.title = p.title + " — НИКМАНН";
+  document.title = p.title + " — НИКММАН";
 
   const card = NK.data.forFreelancers.find((c) => c.key === key);
   const heroImg = card ? card.img : (p.img || "");
@@ -60,7 +60,7 @@
     : "";
 
   const bottomCardHTML = card
-    ? '<div class="info-cta-card"><div><h2 class="h3">Начните зарабатывать на НИКМАНН</h2><p class="small muted mt-8">Регистрация и публикация услуг бесплатны — комиссия берётся только с завершённых заказов.</p></div><a class="btn btn-dark btn-lg" href="become-freelancer.html">Стать фрилансером</a></div>'
+    ? '<div class="info-cta-card"><div><h2 class="h3">Начните зарабатывать на НИКММАН</h2><p class="small muted mt-8">Регистрация и публикация услуг бесплатны — комиссия берётся только с завершённых заказов.</p></div><a class="btn btn-dark btn-lg" href="become-freelancer.html">Стать фрилансером</a></div>'
     : '<div class="info-cta-card"><div><h2 class="h3">Готовы попробовать платформу?</h2><p class="small muted mt-8">Выберите специалиста в каталоге или разместите свои услуги за 5 минут.</p></div><div class="row" style="flex-wrap:wrap"><a class="btn btn-dark btn-lg" href="search.html">Смотреть каталог</a><a class="btn btn-outline btn-lg" href="help.html">Центр помощи</a></div></div>';
 
   $("#main").innerHTML =

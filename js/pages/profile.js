@@ -31,7 +31,7 @@
       "</div>" +
       '<aside class="prof-aside"><div class="panel"><div class="row-between"><b class="h4">Профиль</b><span class="strength"><b>' + sc + "</b> / 10</span></div><p class=\"small muted mt-8\">Дополните информацию о профиле</p><div class=\"progress mt-24\"><span style=\"width:" + sc * 10 + '%"></span></div>' +
         '<ul class="todo mt-24">' + [["Загрузите фото", !!u.photo, "photo"], ["Укажите полное имя", !!u.fullName, "settings"], ["Добавьте рабочие часы", !!u.hours, "hours"], ["Добавьте телефон", !!u.phone, "settings"]].map((t) => '<li class="' + (t[1] ? "is-done" : "") + '"><span>' + I(t[1] ? "check" : "plus", "ic-xs") + "</span>" + (t[1] ? t[0] : '<button class="link" data-todo="' + t[2] + '">' + t[0] + "</button>") + "</li>").join("") + "</ul></div>" +
-        (u.isFreelancer ? '<a class="btn btn-light btn-block mt-16" href="seller-profile.html">' + I("briefcase", "ic-sm") + "Профиль фриланса</a>" : '<div class="panel-soft mt-16"><b class="h4">Станьте фрилансером</b><p class="small muted mt-8">Продавайте свои услуги на НИКМАНН — это бесплатно.</p><a class="btn btn-dark btn-block mt-16" href="become-freelancer.html">Начать</a></div>') +
+        (u.isFreelancer ? '<a class="btn btn-light btn-block mt-16" href="seller-profile.html">' + I("briefcase", "ic-sm") + "Профиль фриланса</a>" : '<div class="panel-soft mt-16"><b class="h4">Станьте фрилансером</b><p class="small muted mt-8">Продавайте свои услуги на НИКММАН — это бесплатно.</p><a class="btn btn-dark btn-block mt-16" href="become-freelancer.html">Начать</a></div>') +
       "</aside></div></div>";
     bind();
   }

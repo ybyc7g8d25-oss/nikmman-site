@@ -13,7 +13,7 @@
   let pkg = s.packages.find((p) => p.key === param("pkg")) || s.packages[0];
 
   $("#site-header").className = "site-header";
-  $("#site-header").innerHTML = '<div class="header-bar"><div class="wrap"><a class="logo" href="service.html?id=' + s.id + '" aria-label="Назад к услуге"><img src="assets/icons/logo.svg" alt=""><span class="brand-word logo-word">НИКМАНН</span></a><div class="header-spacer"></div><span class="small muted hide-md row">' + I("lock", "ic-sm") + 'Защищённая оплата</span><span class="avatar" style="--size:35px;background:' + NK.state().user.color + '">' + esc(NK.state().user.name[0]) + "</span></div></div>";
+  $("#site-header").innerHTML = '<div class="header-bar"><div class="wrap"><a class="logo" href="service.html?id=' + s.id + '" aria-label="Назад к услуге"><img src="assets/icons/logo.svg" alt=""><span class="brand-word logo-word">НИКММАН</span></a><div class="header-spacer"></div><span class="small muted hide-md row">' + I("lock", "ic-sm") + 'Защищённая оплата</span><span class="avatar" style="--size:35px;background:' + NK.state().user.color + '">' + esc(NK.state().user.name[0]) + "</span></div></div>";
 
   $("#main").innerHTML = '<div class="wrap"><a class="back-link" href="service.html?id=' + s.id + '">' + I("arrowL", "ic-sm") + "Назад к услуге</a>" +
     '<div class="checkout"><div class="checkout-main">' +
@@ -37,7 +37,7 @@
       '<div class="field"><label for="pkg">Пакет</label><select class="select" id="pkg">' + s.packages.map((p) => '<option value="' + p.key + '"' + (p.key === pkg.key ? " selected" : "") + ">" + esc(p.name) + " — " + NK.money(p.price) + "</option>").join("") + "</select></div>" +
       '<div class="sum-rows"><div class="row-between"><span id="pkg-label"></span><span id="pkg-price"></span></div><div class="row-between"><span>Комиссия сервиса</span><span id="fee"></span></div><div class="row-between"><span>Срок выполнения</span><span id="days"></span></div></div>' +
       '<button class="btn btn-brand btn-block mt-24" id="pay">Оплатить <span class="grow"></span>' + I("right", "ic-sm") + "</button>" +
-      '<p class="tiny muted mt-16">Нажимая кнопку, вы соглашаетесь с <a class="link" href="info.html?p=terms" target="_blank">условиями использования</a> и условиями оплаты НИКМАНН.</p>' +
+      '<p class="tiny muted mt-16">Нажимая кнопку, вы соглашаетесь с <a class="link" href="info.html?p=terms" target="_blank">условиями использования</a> и условиями оплаты НИКММАН.</p>' +
       '<p class="safe-note">' + I("shield", "ic-sm") + "Безопасная и защищенная оплата</p></div></aside></div></div>";
 
   function sum() {

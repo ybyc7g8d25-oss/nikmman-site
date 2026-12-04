@@ -1,5 +1,5 @@
 /* =========================================================
-   НИКМАНН — мобильное приложение (кликабельный прототип)
+   НИКММАН — мобильное приложение (кликабельный прототип)
    Одностраничное приложение на хеш-адресах:
    app.html#/home, #/svc/s1, #/chat/c1 …
    Данные и вход общие с сайтом: ядро js/app.js + демо-данные js/data.js
@@ -112,7 +112,7 @@
     tabs(r.opt.tab);
     view.scrollTop = mode === "back" ? (scrollMemo[depth] || 0) : mode === "same" ? keep : 0;
     if (out.bind) out.bind(view.firstElementChild, params, p.q);
-    document.title = (out.title ? out.title + " — " : "") + "НИКМАНН";
+    document.title = (out.title ? out.title + " — " : "") + "НИКММАН";
   }
 
   /* ---------------- Нижнее меню ---------------- */
@@ -204,7 +204,7 @@
   function hsec(title, list, more) {
     return '<section class="sec"><div class="sec-head"><h2 class="h2">' + esc(title) + "</h2>" + (more ? '<a class="link" href="' + more + '">Все</a>' : "") + '</div><div class="hscroll">' + list.map((s) => svcCard(s)).join("") + "</div></section>";
   }
-  const legal = '<p class="legal">Присоединяясь, вы соглашаетесь с <a href="#/info/terms">Условиями предоставления услуг</a> НИКМАНН и время от времени получаете от нас электронные письма. Пожалуйста, ознакомьтесь с нашей <a href="#/info/privacy">Политикой конфиденциальности</a>, чтобы узнать, как мы используем ваши персональные данные.</p>';
+  const legal = '<p class="legal">Присоединяясь, вы соглашаетесь с <a href="#/info/terms">Условиями предоставления услуг</a> НИКММАН и время от времени получаете от нас электронные письма. Пожалуйста, ознакомьтесь с нашей <a href="#/info/privacy">Политикой конфиденциальности</a>, чтобы узнать, как мы используем ваши персональные данные.</p>';
   const SOC = { vk: ["ВКонтакте", "VK ID"], tg: ["Telegram", "Telegram Login"] };
   const socBtn = (k, label) => '<button type="button" class="soc-btn" data-soc="' + k + '">' + ((NK.socIcons || {})[SOC[k][0]] || "") + esc(label) + "</button>";
   const notFound = () => ({ html: top("", { back: "/home" }) + empty("search", "Ничего не найдено", "Возможно, страница была удалена.", '<a class="btn btn-dark" href="#/home">На главную</a>') });
@@ -263,7 +263,7 @@
   /* ---------- Заставка ---------- */
   route("/", () => ({
     full: true,
-    html: '<section class="splash"><img class="splash-bg" src="assets/img/hero.jpg" alt=""><h1 class="splash-brand">НИКМАНН</h1><p class="splash-tag">Находи проекты или людей под задачу.</p>' +
+    html: '<section class="splash"><img class="splash-bg" src="assets/img/hero.jpg" alt=""><h1 class="splash-brand">НИКММАН</h1><p class="splash-tag">Находи проекты или людей под задачу.</p>' +
       '<div class="roles"><a class="role" href="#/welcome?role=buyer">' + illu("search") + '<b>Я покупатель</b><span>Ищу исполнителей для своих задач</span></a>' +
       '<a class="role" href="#/welcome?role=seller">' + illu("trend") + '<b>Я фрилансер</b><span>Предлагаю свои услуги на платформе</span></a></div>' +
       '<a class="splash-login" href="#/login">Войти</a></section>',
@@ -277,14 +277,14 @@
 
   route("/welcome", (p, q) => ({
     title: "Добро пожаловать",
-    html: authShell('<p class="auth-hello">Добро пожаловать на</p><div class="auth-brand brand-word">НИКМАНН</div>' +
+    html: authShell('<p class="auth-hello">Добро пожаловать на</p><div class="auth-brand brand-word">НИКММАН</div>' +
       '<div class="soc-stack">' + socBtn("vk", "Войти с помощью ВКонтакте") + socBtn("tg", "Войти с помощью Telegram") + "</div>" +
       '<a class="auth-email" href="#/register' + qs(q) + '">Использовать электронную почту</a>' + legal, "/"),
   }), { guest: true });
 
   route("/register", (p, q) => ({
     title: "Регистрация",
-    html: authShell('<p class="auth-hello">Добро пожаловать на</p><div class="auth-brand brand-word">НИКМАНН</div>' +
+    html: authShell('<p class="auth-hello">Добро пожаловать на</p><div class="auth-brand brand-word">НИКММАН</div>' +
       '<h1 class="auth-title">Создать аккаунт</h1><p class="auth-sub">Уже есть аккаунт? <a class="link" href="#/login' + qs(q) + '" data-replace>Войдите</a></p>' +
       '<form class="auth-form" novalidate>' + emailField + passField(true) + '<ul class="rules">' + RULES.map((r) => "<li>" + I("check") + r[1] + "</li>").join("") + "</ul>" +
       '<button class="btn btn-dark btn-block" type="submit">Продолжить</button></form>' +
@@ -294,7 +294,7 @@
 
   route("/login", (p, q) => ({
     title: "Вход",
-    html: authShell('<p class="auth-hello">С возвращением на</p><div class="auth-brand brand-word">НИКМАНН</div>' +
+    html: authShell('<p class="auth-hello">С возвращением на</p><div class="auth-brand brand-word">НИКММАН</div>' +
       '<h1 class="auth-title">Войти в аккаунт</h1><p class="auth-sub">Нет аккаунта? <a class="link" href="#/register' + qs(q) + '" data-replace>Создайте!</a></p>' +
       '<form class="auth-form" novalidate>' + emailField + passField(false) + '<div class="auth-forgot"><a class="link" href="#/reset">Забыли пароль?</a></div>' +
       '<button class="btn btn-dark btn-block" type="submit">Продолжить</button></form>' +
@@ -565,7 +565,7 @@
         '<button class="pay-opt" data-m="sbp"><span class="radio"></span><span class="grow">СБП<small>Оплата по QR-коду через приложение банка</small></span>' + I("grid", "ic-sm") + "</button></section>" +
         '<div class="pay-bar" style="margin-top:24px"><div class="co-total" style="margin:0 0 12px;padding:0;border:0"><span>Общая цена</span><span id="total">' + NK.money(pk.price + NK.fee(pk.price)) + "</span></div>" +
         '<button class="btn btn-dark btn-block" id="pay">Оплатить</button>' +
-        '<p class="legal">Нажимая кнопку, вы соглашаетесь с <a href="#/info/terms">условиями использования</a> и условиями оплаты НИКМАНН. Деньги поступят исполнителю только после того, как вы примете работу.</p>' +
+        '<p class="legal">Нажимая кнопку, вы соглашаетесь с <a href="#/info/terms">условиями использования</a> и условиями оплаты НИКММАН. Деньги поступят исполнителю только после того, как вы примете работу.</p>' +
         '<div class="safe">' + I("shield") + "Безопасная и защищённая оплата</div></div>",
       bind: function (el) {
         $$("[data-k]", el).forEach((b) => b.addEventListener("click", () => { pk = s.packages.find((x) => x.key === b.dataset.k); $$("[data-k]", el).forEach((x) => x.classList.toggle("is-on", x === b)); $("#sum", el).innerHTML = sum(); $("#total", el).textContent = NK.money(pk.price + NK.fee(pk.price)); history.replaceState(history.state, "", "#/checkout/" + s.id + "?pkg=" + pk.key); }));
@@ -977,7 +977,7 @@
     html: top("Поддержка", { back: "/me" }) + '<p class="text-block muted" style="margin:4px 0 10px">Ответы на частые вопросы. Не нашли ответ — напишите нам, отвечаем в среднем за 15 минут.</p>' +
       D.faq.map((x) => '<details class="faq"><summary>' + esc(x.q) + I("down") + "</summary><p>" + esc(x.a) + "</p></details>").join("") +
       '<div class="pad" style="margin-top:20px"><button class="btn btn-dark btn-block" id="sup">' + I("message", "ic-sm") + "Написать в поддержку</button></div>",
-    bind: (el) => $("#sup", el).addEventListener("click", () => openChatByName("Поддержка НИКМАНН", "#1e1e1e", "Вопрос в поддержку")),
+    bind: (el) => $("#sup", el).addEventListener("click", () => openChatByName("Поддержка НИКММАН", "#1e1e1e", "Вопрос в поддержку")),
   }), { auth: true });
 
   route("/info/:key", (p) => {

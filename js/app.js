@@ -1,5 +1,5 @@
 /* =========================================================
-   НИКМАНН — ядро фронтенда
+   НИКММАН — ядро фронтенда
    - состояние пользователя (localStorage — временная замена серверу)
    - шапка / подвал / мобильное меню
    - карточки услуг, модальные окна, уведомления (тосты)
@@ -200,7 +200,7 @@
     S.notifs = [
       { id: uid("n"), text: "Мария сдала заказ «Монтаж ролика» — проверьте результат", href: "order.html?id=" + S.orders[1].id, t: t - 2 * 36e5, read: false },
       { id: uid("n"), text: "Новое сообщение от Алексея", href: "messages.html?chat=c2", t: t - 3 * 36e5, read: false },
-      { id: uid("n"), text: "Добро пожаловать на НИКМАНН! Заполните профиль, чтобы получать точные рекомендации.", href: "profile.html", t: t - 5 * 36e5, read: true },
+      { id: uid("n"), text: "Добро пожаловать на НИКММАН! Заполните профиль, чтобы получать точные рекомендации.", href: "profile.html", t: t - 5 * 36e5, read: true },
     ];
     S.collections = [{ id: "col1", name: "Проект 1", svcs: ["s1", "s5", "s2", "s6"], fls: ["san"] }];
     S.favs = ["s1", "s5", "s2", "s6"];
@@ -317,7 +317,7 @@
       (reg ? '<div class="pass-meter"><span></span></div>' : '<div class="auth-forgot"><button class="link" type="button" data-auth-mode="reset">Забыли пароль?</button></div>') + "</div>" +
       '<button class="btn btn-brand btn-block auth-submit" type="submit">Продолжить</button></form>' +
       '<div class="auth-or2">или</div><div class="auth-soc">' + Object.keys(SOC).map((k) => '<button type="button" class="soc-btn" data-social="' + k + '">' + SOC[k] + k + "</button>").join("") + "</div>" +
-      '<p class="auth-legal">Присоединяясь, вы соглашаетесь с <a href="info.html?p=terms" target="_blank">Условиями предоставления услуг</a> НИКМАНН и время от времени получаете от нас электронные письма. Пожалуйста, ознакомьтесь с нашей <a href="info.html?p=privacy" target="_blank">Политикой конфиденциальности</a>, чтобы узнать, как мы используем ваши персональные данные.</p>' +
+      '<p class="auth-legal">Присоединяясь, вы соглашаетесь с <a href="info.html?p=terms" target="_blank">Условиями предоставления услуг</a> НИКММАН и время от времени получаете от нас электронные письма. Пожалуйста, ознакомьтесь с нашей <a href="info.html?p=privacy" target="_blank">Политикой конфиденциальности</a>, чтобы узнать, как мы используем ваши персональные данные.</p>' +
       '<p class="auth-demo">Демо-вход для проверки: <button type="button" class="link" data-demo="buyer">покупатель</button> · <button type="button" class="link" data-demo="seller">фрилансер</button></p>';
   }
   NK.authCardHTML = function (mode, o) {
@@ -407,7 +407,7 @@
   });
 
   /* ---------------- ШАПКА ---------------- */
-  const logoHTML = (href, label) => '<a class="logo" href="' + href + '" aria-label="' + label + '"><img src="assets/icons/logo.svg" alt=""><span class="brand-word logo-word">НИКМАНН</span></a>';
+  const logoHTML = (href, label) => '<a class="logo" href="' + href + '" aria-label="' + label + '"><img src="assets/icons/logo.svg" alt=""><span class="brand-word logo-word">НИКММАН</span></a>';
   const searchFormHTML = (cls) => '<form class="header-search' + (cls ? " " + cls : "") + '" action="search.html" role="search"><input name="q" type="search" placeholder="Найти услугу или специалиста…" aria-label="Поиск" value="' + esc(param("q") || "") + '"><button type="submit" aria-label="Найти">' + I("search") + "</button></form>";
   const catBar = (active) => '<div class="cat-bar"><div class="wrap"><nav class="cat-scroll" aria-label="Категории">' +
     D.categories.map((c) => '<a class="cat-link' + (active === c.slug ? " is-active" : "") + '" href="search.html?cat=' + c.slug + '">' + esc(c.name) + "</a>").join("") +
@@ -464,7 +464,7 @@
       D.categories.filter((c) => c.slug !== "popular").map((c) => '<a class="dd-item" href="search.html?cat=' + c.slug + '">' + esc(c.name) + '<span class="dd-meta">' + c.subs.length + "</span></a>").join("") +
       '<div class="dd-sep" style="grid-column:1/-1"></div><a class="dd-item" href="search.html" style="grid-column:1/-1;font-weight:600;color:var(--c-ink)">' + I("grid") + 'Смотреть все услуги' + I("arrowR", "ic-sm", ' style="margin-left:auto"') + "</a></div></div>";
     return '<div class="header-bar"><div class="wrap">' +
-      logoHTML("index.html", "НИКМАНН — на главную") +
+      logoHTML("index.html", "НИКММАН — на главную") +
       searchFormHTML(isHome ? "is-hero-hidden" : "") +
       '<div class="header-spacer"></div>' +
       '<nav class="header-nav" aria-label="Основное меню">' +
@@ -479,7 +479,7 @@
   }
   function headerBuyer() {
     return '<div class="header-bar"><div class="wrap">' +
-      logoHTML("catalog.html", "НИКМАНН — на главную") +
+      logoHTML("catalog.html", "НИКММАН — на главную") +
       searchFormHTML("") +
       '<div class="header-spacer"></div><div class="header-actions">' +
       '<a class="icon-btn hide-md" href="favorites.html" aria-label="Избранное">' + I("heart") + "</a>" + msgDropdown() + notifDropdown() + ordersDropdown() + userMenu() +
@@ -488,7 +488,7 @@
   function headerSeller() {
     const dd = (label, items) => '<div class="dd"><button class="nav-pill" data-dd>' + label + I("down") + '</button><div class="dd-panel">' + items.map((i) => '<a class="dd-item" href="' + i[1] + '">' + I(i[2]) + i[0] + "</a>").join("") + "</div></div>";
     return '<div class="header-bar"><div class="wrap">' +
-      logoHTML("seller-profile.html", "НИКМАНН — кабинет фрилансера") +
+      logoHTML("seller-profile.html", "НИКММАН — кабинет фрилансера") +
       '<nav class="header-nav" aria-label="Кабинет">' +
       dd("Бизнес", [["Профиль", "seller-profile.html", "user"], ["Заказы", "orders.html", "bag"], ["Услуги", "services.html", "grid"], ["Заработок", "earnings.html", "dollar"]]) + '<span class="nav-sep"></span>' +
       dd("Заказы", [["Активные", "orders.html?tab=active", "clock"], ["Сданные", "orders.html?tab=delivered", "upload"], ["Завершённые", "orders.html?tab=done", "check"], ["Отменённые", "orders.html?tab=cancel", "x"]]) + '<span class="nav-sep"></span>' +
@@ -498,7 +498,7 @@
   }
   function mobileMenu() {
     const L = (t, h) => '<a href="' + h + '">' + t + I("right", "ic-sm") + "</a>";
-    let h = '<div class="mobile-menu" id="mobile-menu" aria-hidden="true"><div class="mobile-menu-head"><a class="logo" href="index.html"><img src="assets/icons/logo.svg" alt=""><span class="brand-word" style="font-size:18px">НИКМАНН</span></a><button class="icon-btn" data-burger-close aria-label="Закрыть меню">' + I("x") + "</button></div>";
+    let h = '<div class="mobile-menu" id="mobile-menu" aria-hidden="true"><div class="mobile-menu-head"><a class="logo" href="index.html"><img src="assets/icons/logo.svg" alt=""><span class="brand-word" style="font-size:18px">НИКММАН</span></a><button class="icon-btn" data-burger-close aria-label="Закрыть меню">' + I("x") + "</button></div>";
     if (NK.isLogged()) {
       h += '<form action="search.html" class="input-icon" role="search">' + I("search") + '<input class="input" name="q" type="search" placeholder="Поиск по задачам и специалистам"></form><nav>';
       if (NK.mode() === "seller") h += '<div class="mm-group">Кабинет фрилансера</div>' + L("Профиль", "seller-profile.html") + L("Заказы", "orders.html") + L("Услуги", "services.html") + L("Заработок", "earnings.html") + L("Аналитика", "analytics.html");
@@ -520,10 +520,10 @@
     const col = (t, items) => "<div><h4>" + t + "</h4><ul>" + items.map((i) => '<li><a href="' + i[1] + '">' + esc(i[0]) + "</a></li>").join("") + "</ul></div>";
     return '<div class="wrap"><div class="footer-cols">' +
       col("Категории", D.categories.filter((c) => c.slug !== "popular").map((c) => [c.name, "search.html?cat=" + c.slug])) +
-      col("Для клиентов", [["Устройство НИКМАНН", "info.html?p=device"], ["Вопросы", "help.html"], ["Ответы", "help.html#all"], ["Найти фрилансера", "search.html"]]) +
+      col("Для клиентов", [["Устройство НИКММАН", "info.html?p=device"], ["Вопросы", "help.html"], ["Ответы", "help.html#all"], ["Найти фрилансера", "search.html"]]) +
       col("Для фрилансеров", [["Стать фрилансером", "become-freelancer.html"], ["Сообщество", "info.html?p=community"], ["События", "info.html?p=events"]]) +
       col("Компания", [["О платформе", "info.html?p=about"], ["Помощь", "help.html"], ["Безопасность", "info.html?p=security"], ["Доверие", "info.html?p=trust"], ["Конфиденциальность", "info.html?p=privacy"], ["Новости", "info.html?p=news"], ["Приложение", "info.html?p=app"], ["Условия", "info.html?p=terms"], ["Анонсы", "info.html?p=announcements"]]) +
-      '</div><div class="footer-bottom"><div class="footer-brand"><span class="brand-word">НИКМАНН</span><span>© 2026</span></div>' +
+      '</div><div class="footer-bottom"><div class="footer-brand"><span class="brand-word">НИКММАН</span><span>© 2026</span></div>' +
       '<div class="footer-tools"><a class="soc" href="#" data-soon="Telegram-канал" aria-label="Telegram"><img src="assets/icons/telegram.svg" alt=""></a><a class="soc" href="#" data-soon="Сообщество ВКонтакте" aria-label="ВКонтакте"><img src="assets/icons/vk.svg" alt=""></a>' +
       '<div class="dd"><button class="soc" data-dd aria-label="Другие соцсети">' + I("more") + '</button><div class="dd-panel right" style="top:auto;bottom:calc(100% + 10px);min-width:200px"><a class="dd-item" href="#" data-soon="YouTube-канал">YouTube</a><a class="dd-item" href="#" data-soon="Канал в Дзене">Дзен</a><a class="dd-item" href="#" data-soon="Rutube-канал">Rutube</a></div></div>' +
       '<span class="vsep"></span><button data-lang>' + I("globe") + "RU</button><button data-currency>" + I("dollar") + S.settings.currency + "</button></div></div></div>";

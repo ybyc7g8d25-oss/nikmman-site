@@ -139,7 +139,7 @@
 .join-row { margin-top: 32px; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
 .join-row .btn { min-width: 210px; }
 
-/* НИКМАНН для фрилансеров (строгий матовый графит) */
+/* НИКММАН для фрилансеров (строгий матовый графит) */
 .fl-panel {
   position: relative; border-radius: var(--r-xl);
   background: #141517;

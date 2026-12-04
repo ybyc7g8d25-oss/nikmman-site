@@ -3,7 +3,7 @@
    Одностраничное приложение на хеш-адресах:
    app.html#/home, #/svc/s1, #/chat/c1 …
    Данные и вход общие с сайтом: ядро js/app.js + демо-данные js/data.js
-   (localStorage «nikmann:v1»). Места для бэкенда помечены // API:
+   (localStorage «nikmman:v1»). Места для бэкенда помечены // API:
    ========================================================= */
 (function () {
   "use strict";
@@ -329,7 +329,7 @@
       const btn = $("button[type=submit]", el); btn.disabled = true; btn.textContent = mode === "register" ? "Создаём аккаунт…" : "Входим…";
       setTimeout(() => { NK.login({ email: email.value.trim() }); finish(false, mode === "register"); }, 700);
     });
-    $$("[data-demo]", el).forEach((b) => b.addEventListener("click", () => { NK.login({ email: "vendi@nikmann.ru", name: "Vendi", freelancer: b.dataset.demo === "seller" }); finish(); }));
+    $$("[data-demo]", el).forEach((b) => b.addEventListener("click", () => { NK.login({ email: "vendi@nikmman.ru", name: "Vendi", freelancer: b.dataset.demo === "seller" }); finish(); }));
   }
 
   route("/reset", () => ({

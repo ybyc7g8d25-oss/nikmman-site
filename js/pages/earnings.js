@@ -78,7 +78,7 @@
           const from = +new Date($("#rp-f", m).value), to = +new Date($("#rp-t", m).value) + 864e5;
           const rows = [["Дата", "Описание", "Покупатель", "Заказ", "Сумма, USD"]].concat(c.sold.filter((o) => o.status === "done" && o.created >= from && o.created <= to).map((o) => [fmtDate(o.created), o.title, o.buyer, o.id, (o.price * NET).toFixed(2)]));
           const csv = "﻿" + rows.map((r) => r.map((x) => '"' + String(x).replace(/"/g, '""') + '"').join(";")).join("\n");
-          const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" })); a.download = "nikmann-income-report.csv"; document.body.appendChild(a); a.click(); a.remove();
+          const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" })); a.download = "nikmman-income-report.csv"; document.body.appendChild(a); a.click(); a.remove();
           close(); NK.toast("Отчёт скачан");
         }) });
     });

@@ -26,9 +26,10 @@
 
   /* ---------------- Хранилище ---------------- */
   // API: всё состояние ниже в боевой версии хранится на сервере.
-  const KEY = "nikmann:v1";
+  const KEY = "nikmman:v1";
+  const OLD_KEY = "nikmann:v1"; // прежнее имя ключа — забираем сохранённые демо-данные один раз
   const store = {
-    read() { try { return JSON.parse(localStorage.getItem(KEY)) || null; } catch (e) { return null; } },
+    read() { try { return JSON.parse(localStorage.getItem(KEY) || localStorage.getItem(OLD_KEY)) || null; } catch (e) { return null; } },
     write(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) { /* приватный режим — работаем в памяти */ } },
   };
   function freshState() {
